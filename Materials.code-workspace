@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "../../../Materials"
+		},
+		{
+			"path": "../calculator"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {}
+}
